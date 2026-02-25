@@ -1,0 +1,79 @@
+SAYAN PAUL PORTFOLIO - LOCAL INSTALLATION GUIDE
+================================================
+
+📋 PREREQUISITES:
+- Node.js (version 18 or higher) - Download from: https://nodejs.org/
+- pnpm package manager (recommended) or npm
+
+🔧 INSTALLATION STEPS:
+
+1. EXTRACT THE PROJECT:
+   - Extract the portfolio-project.zip file to your desired location
+   - Open terminal/command prompt and navigate to the extracted folder
+
+2. INSTALL DEPENDENCIES:
+   Run one of these commands:
+   
+   Using pnpm (recommended):
+   pnpm install
+   
+   Or using npm:
+   npm install
+
+3. START DEVELOPMENT SERVER:
+   Using pnpm:
+   pnpm run dev
+   
+   Or using npm:
+   npm run dev
+
+4. VIEW THE WEBSITE:
+   - Open your browser and go to: http://localhost:5173
+   - The website will automatically reload when you make changes
+
+📁 PROJECT STRUCTURE:
+- src/components/ - All React components
+- src/pages/ - Page components  
+- public/ - Static assets (images, icons, etc.)
+- index.html - Main HTML file
+
+✏️ CUSTOMIZATION:
+- Edit components in src/components/ folder
+- Update personal information in the component files
+- Replace image placeholders with your actual photos
+- Modify colors in Tailwind CSS classes
+
+🎨 COLOR SCHEME:
+Current theme uses orange/amber colors. To change:
+- Search for "orange-" and "amber-" in component files
+- Replace with your preferred Tailwind colors (e.g., "blue-", "purple-")
+
+🚀 DEPLOYMENT:
+To build for production:
+pnpm run build
+or
+npm run build
+
+The built files will be in the 'dist' folder.
+
+📦 INCLUDED PACKAGES:
+- React 18
+- TypeScript
+- Vite (build tool)
+- Tailwind CSS
+- Shadcn-ui components
+- Lucide React icons
+- React Router
+- TanStack Query
+
+🆘 TROUBLESHOOTING:
+- If port 5173 is busy, Vite will automatically use another port
+- Clear browser cache if changes don't appear
+- Run 'pnpm run lint' to check for code issues
+
+💡 DEVELOPMENT TIPS:
+- Use VS Code with Tailwind CSS extension for better development experience
+- Components are modular - easy to modify individual sections
+- All data is in the component files - no external database needed
+
+For questions or issues, refer to the documentation of the respective packages.
