@@ -26,6 +26,7 @@ const researchProjects = [
     tags: ["Machine Learning", "Transformers", "CNN", "Speech Processing", "HCI"],
     image: "/emoformer.png"
   }
+  
 ];
 
 export default function Research() {

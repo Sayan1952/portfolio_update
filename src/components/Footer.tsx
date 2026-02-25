@@ -75,7 +75,7 @@ export default function Footer() {
           <div className="border-t border-slate-700 pt-8 mt-8">
             <div className="flex flex-col md:flex-row justify-between items-center gap-4">
               <p className="text-slate-400 text-sm">
-                © 2025 Sayan Paul. All rights reserved.
+                © 2026 Sayan Paul. All rights reserved.
               </p>
               <p className="text-slate-400 text-sm flex items-center gap-1">
                 Made with <Heart className="w-4 h-4 text-red-400" /> using React & Tailwind CSS
